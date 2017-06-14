@@ -166,3 +166,37 @@ e.g.
 ```
 # Maven Plugin List 
 https://maven.apache.org/plugins/
+
+# Get rid of unused dependencies
+Simply add below plugin
+```sh
+ <build>
+        <plugins>
+            
+            <plugin>
+                <artifactId>maven-dependency-plugin</artifactId>
+                <version>2.0</version>
+            </plugin>
+        </plugins>
+    </build>
+```
+Now trigger below
+```sh
+mvn dependency:analyse
+```
+You will get the warnings for unused dependency.
+```sh
+[INFO] --- maven-dependency-plugin:2.0:analyze (default-cli) @ TestTrialMAven ---
+[WARNING] Unused declared dependencies found:
+[WARNING]    org.springframework.boot:spring-boot-starter-test:jar:1.5.3.RELEASE:test
+[WARNING]    org.springframework.boot:spring-boot-starter:jar:1.5.3.RELEASE:compile
+[WARNING]    com.jcraft:jsch:jar:0.1.54:compile
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time: 2.052 s
+[INFO] Finished at: 2017-06-14T17:23:44+05:30
+[INFO] Final Memory: 19M/309M
+[INFO] ------------------------------------------------------------------------
+
+```
