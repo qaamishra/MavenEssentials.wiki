@@ -67,3 +67,50 @@ This command will invoke the generate goal of the Maven archetype plugin to crea
     </plugins>
 </build>
 ```
+
+# Multi module project
+
+```sh
+<!--Parent POM -->
+	<project xmlns="http://maven.apache.org/POM/4.0.0"  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0  http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>org.sonatype.mavenbook.multi</groupId>
+    <artifactId>simple-parent</artifactId>
+    <packaging>pom</packaging>
+    <version>1.0</version>
+    <name>Multi Chapter Simple Parent Project</name>
+
+    <modules>
+        <module>simple-weather</module>
+        <module>simple-webapp</module>
+    </modules>
+	</project>
+	
+<!--Child POM -->
+	<project xmlns="http://maven.apache.org/POM/4.0.0"  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0  http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+   
+   <parent>
+        <groupId>org.sonatype.mavenbook.multi</groupId>
+        <artifactId>simple-parent</artifactId>
+        <version>1.0</version>
+    </parent>
+	
+    <artifactId>simple-weather</artifactId>
+    <packaging>jar</packaging>
+	
+<!--Child POM -->	
+   <project xmlns="http://maven.apache.org/POM/4.0.0"  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0  http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    
+	<parent>
+        <groupId>org.sonatype.mavenbook.multi</groupId>
+        <artifactId>simple-parent</artifactId>
+        <version>1.0</version>
+    </parent>
+
+    <artifactId>simple-webapp</artifactId>
+    <packaging>war</packaging>
+    <name>simple-webapp Maven Webapp</name>
+```
