@@ -69,7 +69,7 @@ This command will invoke the generate goal of the Maven archetype plugin to crea
 ```
 
 # Multi module project
-
+All the common dependencies or plugins like surefire plugin which helps run the unit test can be included in the parent POM
 
 Parent POM
 ```sh
