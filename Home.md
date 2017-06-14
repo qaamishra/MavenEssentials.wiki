@@ -119,6 +119,7 @@ Child POM
 ```
 
 # Maven Properties
+```sh
 ${project.basedir} 
 This references to the root folder of the module/project (the location where the current pom.xml file is located)
 POM properties referencing useful build locations, with default values defined in the Super POM:
@@ -132,3 +133,4 @@ ${project.build.sourceDirectory}
 This represents by default the src/main/java folder.
 ${project.build.testSourceDirectory}
 This represents by default the src/test/java folder.
+```
