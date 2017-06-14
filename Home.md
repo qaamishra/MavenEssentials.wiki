@@ -20,43 +20,48 @@ This command will invoke the generate goal of the Maven archetype plugin to crea
 
 # User defined variable :
 
-`<properties>`
-	`<spring.version>3.1.2.RELEASE</spring.version>`
-`</properties>`
+```sh
+<properties>
+	<spring.version>3.1.2.RELEASE</spring.version>
+</properties>
 
-`<dependencies>`
+<dependencies>
 
-	`<dependency>`
-		`<groupId>org.springframework</groupId>`
-		`<artifactId>spring-core</artifactId>`
-		`<version>${spring.version}</version>`
-	`</dependency>`
+	<dependency>
+		<groupId>org.springframework</groupId>
+		<artifactId>spring-core</artifactId>
+		<version>${spring.version}</version>
+	</dependency>
 
-	`<dependency>`
-		`<groupId>org.springframework</groupId>`
-		`<artifactId>spring-context</artifactId>`
-		`<version>${spring.version}</version>`
-	`</dependency>`
+	<dependency>
+		<groupId>org.springframework</groupId>
+		<artifactId>spring-context</artifactId>
+		<version>${spring.version}</version>
+	</dependency>
 
-`</dependencies>`
-
+</dependencies>
+```
 # Maven compiler
-`<properties>`
-    `<maven.compiler.target>1.8</maven.compiler.target>`
-    `<maven.compiler.source>1.8</maven.compiler.source>`
-`</properties>`
+```sh
+<properties>
+    <maven.compiler.target>1.8</maven.compiler.target>
+    <maven.compiler.source>1.8</maven.compiler.source>
+</properties>
+```
 
 # OR Alternative
-`<build>`
-    `<plugins>`
-        `<plugin>`
-            `<groupId>org.apache.maven.plugins</groupId>`
-            `<artifactId>maven-compiler-plugin</artifactId>`
-            `<version>3.6.1</version>`
-            `<configuration>`
-                `<source>1.8</source>`
-                `<target>1.8</target>`
-            `</configuration>`
-        `</plugin>`
-    `</plugins>`
-`</build>`
+```sh
+<build>
+    <plugins>
+        <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-compiler-plugin</artifactId>
+            <version>3.6.1</version>
+            <configuration>
+                <source>1.8</source>
+                <target>1.8</target>
+            </configuration>
+        </plugin>
+    </plugins>
+</build>
+```
