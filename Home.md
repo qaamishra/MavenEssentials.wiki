@@ -16,3 +16,26 @@ Environment Variables:
             ````-DinteractiveMode=false````
 
 This command will invoke the generate goal of the Maven archetype plugin to create a simple Java project. You will see that the following project structure is created with a sample POM file. The name of the root or the base directory is derived from the value of the artifactId parameter:
+
+
+# User defined variable :
+
+`<properties>`
+	`<spring.version>3.1.2.RELEASE</spring.version>`
+`</properties>`
+
+`<dependencies>`
+
+	`<dependency>`
+		`<groupId>org.springframework</groupId>`
+		`<artifactId>spring-core</artifactId>`
+		`<version>${spring.version}</version>`
+	`</dependency>`
+
+	`<dependency>`
+		`<groupId>org.springframework</groupId>`
+		`<artifactId>spring-context</artifactId>`
+		`<version>${spring.version}</version>`
+	`</dependency>`
+
+`</dependencies>`
