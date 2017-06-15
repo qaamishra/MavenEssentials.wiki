@@ -44,7 +44,7 @@ This command will invoke the generate goal of the Maven archetype plugin to crea
 </dependencies>
 ```
 
-#Set System Variable
+# Set System Variable
 ```sh
  <build>
         <plugins>
