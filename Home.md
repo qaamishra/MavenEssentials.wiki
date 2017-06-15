@@ -231,3 +231,8 @@ You will get the warnings for unused dependency.
 # How to Debug a Test Run with Maven
 * https://doc.nuxeo.com/corg/how-to-debug-a-test-run-with-maven/
 * http://maven.apache.org/surefire/maven-surefire-plugin/examples/debugging.html
+
+# How to pass a DEV.properties OR QA.properties OR UAT.properties through maven
+* Simply set a system variable in the pom (discussed above in the wiki) : <env>${myenv}</env>.
+* Pass the variable value through command line : mvn clean install -Dmyenv=QA.
+* Through JAVA program fetch the system property of myenv and process the desired property file.
