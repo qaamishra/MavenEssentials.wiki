@@ -43,6 +43,28 @@ This command will invoke the generate goal of the Maven archetype plugin to crea
 
 </dependencies>
 ```
+
+#Set System Variable
+```sh
+ <build>
+        <plugins>
+            <!-- .\MavenEssentials\src\test\java\mavenvariable\TestClass.java-->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>2.19.1</version>
+                <configuration>
+                    <systemPropertyVariables>
+                        <propertyName>propertyValue</propertyName> <!--Hardcoded variable : propertyName and its values:propertyValue-->
+                        <browser>Chrome</browser>  <!--Harcoded variable : browser and its values:Chrome-->
+                        <browserA>${mybrowser}</browserA> <!-- Variable passed at runtime : mvn clean install -Dmybrowser=helloIamCMDParameterForbrowser-->
+                    </systemPropertyVariables>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+```
+
 # Maven compiler
 ```sh
 <properties>
