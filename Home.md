@@ -205,6 +205,8 @@ Simply add below plugin
 Now trigger below
 ```sh
 mvn dependency:analyze
+mvn dependency:analyze-report -The report will be in the target folder dependency-analysis.html
+
 ```
 You will get the warnings for unused dependency.
 ```sh
