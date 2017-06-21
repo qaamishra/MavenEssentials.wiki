@@ -43,6 +43,10 @@ This command will invoke the generate goal of the Maven archetype plugin to crea
 
 </dependencies>
 ```
+# Difference between plugin and dependency
+Consider the example of mavan-dependency-plugin, it comes both as a plugin and dependency.Basically both are jars.
+* Dependency : Gets added to classpath.
+* Plugin : Does not get added to classpath
 
 # Set System Variable
 ```sh
