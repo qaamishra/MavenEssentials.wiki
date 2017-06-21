@@ -197,14 +197,14 @@ Simply add below plugin
             
             <plugin>
                 <artifactId>maven-dependency-plugin</artifactId>
-                <version>2.0</version>
+                <version>3.0.1</version>
             </plugin>
         </plugins>
     </build>
 ```
 Now trigger below
 ```sh
-mvn dependency:analyse
+mvn dependency:analyze
 ```
 You will get the warnings for unused dependency.
 ```sh
