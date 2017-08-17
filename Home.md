@@ -93,7 +93,35 @@ Consider the example of mavan-dependency-plugin, it comes both as a plugin and d
     </plugins>
 </build>
 ```
+# Apache Maven Assembly Plugin To Make Executable Jar
 
+http://www.baeldung.com/executable-jar-with-maven 
+```sh
+<plugin>
+    <groupId>org.apache.maven.plugins</groupId>
+    <artifactId>maven-assembly-plugin</artifactId>
+    <executions>
+        <execution>
+            <phase>package</phase>
+            <goals>
+                <goal>single</goal>
+            </goals>
+            <configuration>
+                <archive>
+                <manifest>
+                    <mainClass>
+                        org.baeldung.executable.ExecutableMavenJar
+                    </mainClass>
+                </manifest>
+                </archive>
+                <descriptorRefs>
+                    <descriptorRef>jar-with-dependencies</descriptorRef>
+                </descriptorRefs>
+            </configuration>
+        </execution>
+    </executions>
+</plugin>
+```
 # Multi module project
 All the common dependencies or plugins like surefire plugin which helps run the unit test can be included in the parent POM
 
