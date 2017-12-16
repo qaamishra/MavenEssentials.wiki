@@ -274,7 +274,8 @@ You will get the warnings for unused dependency.
 #Apache Maven CheckStyle plugin
 POM.xml Configuration : Plugin to be added at build phase
 
-```<build>
+```sh
+<build>
     <plugins>
         <plugin>
             <groupId>org.apache.maven.plugins</groupId>
@@ -297,12 +298,15 @@ POM.xml Configuration : Plugin to be added at build phase
             </configuration>
         </plugin>
     </plugins>
-</build>```
+</build>
+```
 
  
 
-To generate the html report locally
+*To generate the html report locally
 
-```mvn checkstyle:checkstyle```
+```sh
+mvn checkstyle:checkstyle
+```
 
-http://checkstyle.sourceforge.net/checks.html 
+*http://checkstyle.sourceforge.net/checks.html 
