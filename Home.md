@@ -271,7 +271,7 @@ You will get the warnings for unused dependency.
 * Pass the variable value through command line : mvn clean install -Dmyenv=QA.
 * Through JAVA program fetch the system property of myenv and process the desired property file.
 
-#Apache Maven CheckStyle plugin
+# Apache Maven CheckStyle plugin
 POM.xml Configuration : Plugin to be added at build phase
 
 ```sh
@@ -303,10 +303,8 @@ POM.xml Configuration : Plugin to be added at build phase
 
  
 
-*To generate the html report locally
-
+# To generate the html report locally
 ```sh
 mvn checkstyle:checkstyle
 ```
-
-*http://checkstyle.sourceforge.net/checks.html 
+* http://checkstyle.sourceforge.net/checks.html 
